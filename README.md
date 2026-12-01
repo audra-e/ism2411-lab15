@@ -1,2 +1,5 @@
-# ism2411-lab15
-Ism2411 Lab15- Aggregate and Chart
+# ISM2411 Lab 15 — Aggregate & Chart — Capstone Warm-up
+
+Name: Audra
+
+Run command: `python aggregate.py`
